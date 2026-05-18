@@ -18,6 +18,7 @@ import MainFooter from "@/components/MainFooter";
 import TechMeshLinesBackground from "@/components/TechMeshLinesBackground";
 import WhatsappWidgetContainer from "@/components/WhatsappWidgetContainer";
 import HireUs from "@/components/HireUs";
+import { Analytics } from '@vercel/analytics/next';
 
 
 // export const metadata = {
@@ -45,6 +46,7 @@ export default function RootLayout({ children }) {
         <ToastContainer />
         <HireUs/>
         <MainFooter />
+        <Analytics />
       </body>
     </html>
   );
